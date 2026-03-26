@@ -431,7 +431,7 @@ def get_colors(sdf, ncolors, is_freq, custom_breakpoints):
     else:
         breaks = [bot + i * interval for i in range(ncolors + 1)]
     if custom_breakpoints:
-        np.asarray(custom_breakpoints, dtype=np.float64)
+        breaks = np.asarray(custom_breakpoints, dtype=np.float64)
     labels = np.arange(len(breaks) - 1)
     # corner case of only one %id value
     if len(breaks) == 1:
@@ -601,7 +601,7 @@ def make_dot(
     if not breaks:
         breaks = generate_breaks(int(min_val), int(max_val))
     else:
-        [int(x) for x in breaks]
+        breaks = [int(x) for x in breaks]
     xlim = xlim or 0
     # Compute window size (handling exceptions)
     try:

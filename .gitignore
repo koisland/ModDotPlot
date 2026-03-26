@@ -1,0 +1,4 @@
+*.fai
+venv
+build
+*.egg-info
