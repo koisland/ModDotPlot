@@ -416,7 +416,6 @@ def make_scale(vals: list) -> list:
 
 
 def get_colors(sdf, ncolors, is_freq, custom_breakpoints):
-    assert ncolors > 2 and ncolors < 12
     try:
         bot = math.floor(min(sdf["perID_by_events"]))
     except ValueError:
